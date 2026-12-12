@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 11, 2026",
+  "last_updated": "December 12, 2026",
   "data_source": "NAV: api.mfapi.in (AMFI). Static fields: verified AMC disclosures.",
   "funds": [
     {
@@ -33,7 +33,7 @@
       "expense_ratio": "0.60%",
       "exit_load": "1.0% if redeemed within 1 year",
       "riskometer": "Very High",
-      "nav": "Rs. 10.16 (as of 09-12-2026)"
+      "nav": "Rs. 10.15 (as of 10-12-2026)"
     },
     {
       "fund_name": "HDFC ELSS Tax Saver Fund",
