@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 13, 2026",
+  "last_updated": "December 14, 2026",
   "data_source": "NAV: api.mfapi.in (AMFI). Static fields: verified AMC disclosures.",
   "funds": [
     {
@@ -76,7 +76,7 @@
       "expense_ratio": "0.68%",
       "exit_load": "1.0% if redeemed within 1 year",
       "riskometer": "Very High",
-      "nav": "Rs. 212.80 (as of 10-12-2026)"
+      "nav": "Rs. 212.82 (as of 11-12-2026)"
     },
     {
       "fund_name": "SBI Magnum Midcap Fund",
@@ -109,7 +109,7 @@
       "expense_ratio": "0.84%",
       "exit_load": "0.5% if redeemed within 30 days",
       "riskometer": "Very High",
-      "nav": "Rs. 123.09 (as of 10-12-2026)"
+      "nav": "Rs. 123.01 (as of 11-12-2026)"
     },
     {
       "fund_name": "ICICI Prudential Bluechip Fund",
@@ -120,7 +120,7 @@
       "expense_ratio": "0.75%",
       "exit_load": "1.0% if redeemed within 1 year",
       "riskometer": "Very High",
-      "nav": "Rs. 125.76 (as of 10-12-2026)"
+      "nav": "Rs. 126.80 (as of 11-12-2026)"
     },
     {
       "fund_name": "ICICI Prudential Midcap Fund",
@@ -131,7 +131,7 @@
       "expense_ratio": "0.95%",
       "exit_load": "1.0% if redeemed within 1 year",
       "riskometer": "Very High",
-      "nav": "Rs. 101.00 (as of 10-12-2026)"
+      "nav": "Rs. 101.31 (as of 11-12-2026)"
     },
     {
       "fund_name": "ICICI Prudential Smallcap Fund",
@@ -175,7 +175,7 @@
       "expense_ratio": "0.70%",
       "exit_load": "1.0% if redeemed within 1 month",
       "riskometer": "Very High",
-      "nav": "Rs. 206.39 (as of 10-12-2026)"
+      "nav": "Rs. 206.57 (as of 11-12-2026)"
     },
     {
       "fund_name": "Nippon India Large Cap Fund",
@@ -218,7 +218,7 @@
       "expense_ratio": "0.79%",
       "exit_load": "1.0% if redeemed within 1 year",
       "riskometer": "Very High",
-      "nav": "Rs. 183.87 (as of 10-12-2026)"
+      "nav": "Rs. 183.88 (as of 11-12-2026)"
     },
     {
       "fund_name": "Kotak Flexicap Fund",
@@ -251,7 +251,7 @@
       "expense_ratio": "0.64%",
       "exit_load": "1.0% if redeemed within 1 year",
       "riskometer": "Very High",
-      "nav": "Rs. 174.26 (as of 10-12-2026)"
+      "nav": "Rs. 173.36 (as of 11-12-2026)"
     },
     {
       "fund_name": "Kotak ELSS Tax Saver Fund",
@@ -273,7 +273,7 @@
       "expense_ratio": "0.36%",
       "exit_load": "1.0% if redeemed within 1 year",
       "riskometer": "Very High",
-      "nav": "Rs. 717.49 (as of 10-12-2026)"
+      "nav": "Rs. 718.75 (as of 11-12-2026)"
     }
   ]
 }
